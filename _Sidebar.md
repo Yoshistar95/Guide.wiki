@@ -1,4 +1,4 @@
-[Home](https://github.com/Plailect/Guide/wiki)    
+[Home](https://github.com/Yoshistar95/Guide/wiki)    
 [FAQ](https://github.com/Plailect/Guide/wiki/FAQ)    
 [Troubleshooting](https://github.com/Plailect/Guide/wiki/Troubleshooting)    
 **[Get Started](https://github.com/Plailect/Guide/wiki/Get-Started)**

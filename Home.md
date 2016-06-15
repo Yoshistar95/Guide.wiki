@@ -10,7 +10,7 @@
 [如需查看本教程的中文版，请点击这里（由majia67翻译）](
 https://github.com/majia67/3DS-ARM9LoaderHax-Guide/wiki/)
 
-**The crossed out translations are out of date and include instructions that, if followed, will BRICK your device!**
+**De doorgestreepte vertalingen zijn verouderd en bevat instructies, als het wordt gelezen, jouw systeem in een BRICK eindigt!**
 
 #### Read all of the introductory pages before proceeding.
 

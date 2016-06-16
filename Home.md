@@ -16,9 +16,9 @@ https://github.com/majia67/3DS-ARM9LoaderHax-Guide/wiki/)
 
 **Voordat je begint met deze guide, moet je op de hoogte zijn van de risico's van het hacken van je 3DS: ELKE keer dat je je systeem modificeert, is er altijd kans op een PERMANENTE brick. Ze zijn zeldzaam, maar nog steeds mogelijk, dus zorg ervoor dat je ALLE intructies PRECIES goed volgt.**
 
-Deze guide is gemaakt om een gebruiker te helpen om van zijn/haar 3DS systeem van volledig legitieme firmware naar een arm9loaderhax werkende custom firmware (die een bijna volledige toegang tot het apparaat mogelijk maakt voor dingen zoals het installeren van software naar het home menu).
+Deze guide is gemaakt om een gebruiker te helpen om van zijn/haar 3DS systeem van volledig legitieme firmware naar een arm9loaderhax werkende custom firmware te brengen (die een bijna volledige toegang tot het apparaat mogelijk maakt voor dingen zoals het installeren van software naar het home menu).
 
-**Er was wat verwarring over wat voor soort systeem ze bezitten en wat voor naam het gebruikt. Zie [deze](https://github.com/Plailect/Guide/wiki/Device-Info) pagina voor een plaatje voor elk soort 3DS apart.**
+**Er was wat verwarring over wat voor soort systeem sommige gebruikers bezitten en wat voor naam het gebruikte. Zie [deze](https://github.com/Plailect/Guide/wiki/Device-Info) pagina voor een plaatje voor elk soort 3DS apart.**
 
 Deze guide werkt voor de New 3DS, Old 3DS en 2DS voor de regio's EUR, JPN en USA op firmwares 11.0.0 of lager.
 
@@ -30,7 +30,7 @@ Deze guide zal je in stappen doornemen om een entrypoint te krijgen om Homebrew 
 
 De Chinese, Koreaanse en Taiwanese regio's met 4.x die na het blokkeren van de OTP kwam, kunnen *niet* ver genoeg downgraden om de unieke OTP te krijgen om voor arm9loaderhax te kunnen gebruiken.
 
-Een groot deel van deze guide is een langdurige NAND dumps en downgraden, waardoor het *meerdere* uren kan duren om alles voor elkaar te krijgen dankzij de trage 3DS processor.
+Een groot deel van deze guide zijn langdurige NAND dumps en downgrades, waardoor het *meerdere* uren kan duren om alles voor elkaar te krijgen dankzij de trage 3DS processor.
 
 C, K, and T regio's kunnen misschien tijdelijk switchen naar U, E of J, maar dat valt buiten deze guide.
 

@@ -10,32 +10,31 @@
 [如需查看本教程的中文版，请点击这里（由majia67翻译）](
 https://github.com/majia67/3DS-ARM9LoaderHax-Guide/wiki/)
 
-**De doorgestreepte vertalingen zijn verouderd en bevat instructies, als het wordt gelezen, jouw systeem in een BRICK eindigt!**
+**De doorgestreepte vertalingen zijn verouderd en bevat instructies, als het wordt gelezen, die jouw systeem in een BRICK kan laten eindigen!**
 
-#### Read all of the introductory pages before proceeding.
+#### Lees eerst alle introductie pagina's voordat je verder gaat.
 
-**Before beginning the guide, you must know the risks of 3DS hacking: EVERY time you modify your system, there is always the potential for an UNRECOVERABLE brick. They're rare, but still a possibility so make sure you follow ALL directions EXACTLY.**
+**Voordat je begint met deze guide, moet je op de hoogte zijn van de risico's van het hacken van je 3DS: ELKE keer dat je je systeem modificeert, is er altijd kans op een PERMANENTE brick. Ze zijn zeldzaam, maar nog steeds mogelijk, dus zorg ervoor dat je ALLE intructies PRECIES goed volgt.**
 
-This guide is designed to help a user take a completely unmodified 3DS from full stock
-firmware to arm9loaderhax powered custom firmware (which allows almost full control of the device for things such as installing software to the home menu).
+Deze guide is gemaakt om een gebruiker te helpen om van zijn/haar 3DS systeem van volledig legitieme firmware naar een arm9loaderhax werkende custom firmware (die een bijna volledige toegang tot het apparaat mogelijk maakt voor dingen zoals het installeren van software naar het home menu).
 
-**There has been some confusion among users about what devices they own and their names. See [this](https://github.com/Plailect/Guide/wiki/Device-Info) page for images of each kind of 3DS.**
+**Er was wat verwarring over wat voor soort systeem ze bezitten en wat voor naam het gebruikt. Zie [deze](https://github.com/Plailect/Guide/wiki/Device-Info) pagina voor een plaatje voor elk soort 3DS apart.**
 
-This guide will work on New 3DS, Old 3DS, and 2DS in the EUR, JPN, or USA regions on firmware 11.0.0 or below.
+Deze guide werkt voor de New 3DS, Old 3DS en 2DS voor de regio's EUR, JPN en USA op firmwares 11.0.0 of lager.
 
-This guide uses arm9loaderhax, the newest and best method of Custom Firmware that gives us nearly full control of the system only milliseconds into boot, which is similar to the effect of BootMii for the Wii. The benefits of this are numerous, and as such it is recommended to use this guide over any other that relies on outdated software (such as menuhax or rxTools). (We use rxTools in the 9.2.0 update guide because nothing else supports very old software versions.)
+Deze guide gebruikt arm9loaderhax, het nieuwste en beste methode voor Custom Firmware die ons bijna het volledige controle geeft over het systeem alleen maar milliseconden verwijdert van de boot, die erg veel lijkt op Bootmii voor de Wii. De voordelen van dit is ontelbaar en dus aangeraden om deze guide te gebruiken boven alle anderen die afhankelijk zijn van oudere softwares (zoals menuhax of rxTools). (we gebruiken rxTools in de 9.2.0 update guide, omdat geen enkel andere zulke oude software ondersteunt.)
 
-This guide will take you through the steps of getting an entrypoint into the HomeBrew Launcher, downgrading to 9.2.0 to re-enable ARM9-kernel exploits that were blocked, downgrading to version 2.1.0 to get the console-unique OTP, then installing arm9loaderhax + Luma3DS for permanent homebrew on SysNAND and true custom firmware.
+Deze guide zal je in stappen doornemen om een entrypoint te krijgen om Homebrew Launcher te booten, downgraden naar 9.2.0 om ARM9-kernel opnieuw toegankelijk te maken, downgraden naar 2.1.0 om de console-unieke OTP te krijgen en daarna arm9loaderhax + Luma3DS te installeren voor permanent Homebrew op SysNAND en échte custom firmware.
 
-**If everything goes according to plan, you will lose no data and end up with everything that you started with (games, NNID, saves, etc will be preserved).**
+**Als alles gaat volgens plan, dan zul je niks verliezen qua data en saves van spellen en softwares waarmee je was begonnen (spellen, NNID, saves, etc. wordt bewaard)**
 
-The China, Korea, and Taiwan regions shipped with version 4.X which is after the OTP lockout, and as such *cannot* downgrade far enough to get their OTP or use arm9loaderhax.
+De Chinese, Koreaanse en Taiwanese regio's met 4.x die na het blokkeren van de OTP kwam, kunnen *niet* ver genoeg downgraden om de unieke OTP te krijgen om voor arm9loaderhax te kunnen gebruiken.
 
-A large part of this guide is lengthy NAND dumps and downgrades, so the entire process can take *several* hours thanks to the 3DS's slow processor.
+Een groot deel van deze guide is een langdurige NAND dumps en downgraden, waardoor het *meerdere* uren kan duren om alles voor elkaar te krijgen dankzij de trage 3DS processor.
 
-C, K, and T regions may be able to switch to U, E, or J temporarily but that is outside of the scope of this guide.
+C, K, and T regio's kunnen misschien tijdelijk switchen naar U, E of J, maar dat valt buiten deze guide.
 
-This guide was written by me with the process refined and software developed by the fine folks over at [#Cakey on Freenode](http://webchat.freenode.net/?channels=%23Cakey). See the credits page for the full credits, this guide would not exist without them.
+Deze guide was geschreven door mij met de process verfijned en softwares gemaakt door het volk over [#Cakey op Freenode](http://webchat.freenode.net/?channels=%23Cakey). Zie de credits pagina voor een volledig lijst, deze guide zou er niet zijn zonder hem.
 
 Sha256Sum | Zip File
 :---: | :---:
